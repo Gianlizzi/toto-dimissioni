@@ -15,14 +15,14 @@ export default async function HomePage() {
   return (
     <AppShell>
       <section className="mb-8 grid gap-4 lg:grid-cols-[1.5fr_1fr]">
-        <div className="rounded-[2rem] border border-white/10 bg-gradient-to-br from-white/10 to-white/5 p-6 shadow-2xl backdrop-blur">
-          <p className="text-sm uppercase tracking-[0.2em] text-amber-300/80">
+        <div className="rounded-[2rem] border border-slate-200 bg-white p-8 shadow-lg shadow-slate-200/50">
+          <p className="text-sm font-bold uppercase tracking-[0.2em] text-[#F37021]">
             Mercato live
           </p>
-          <h1 className="mt-3 max-w-2xl text-4xl font-bold tracking-tight text-white">
+          <h1 className="mt-3 max-w-2xl text-4xl font-black tracking-tight text-[#8B237D]">
             Toto-Dimissioni
           </h1>
-          <p className="mt-3 max-w-2xl text-base text-slate-300">
+          <p className="mt-3 max-w-2xl text-base font-medium text-slate-600">
             Vota il collega più probabile, guarda le quote muoversi e segui il trend
             degli ultimi 7 giorni.
           </p>

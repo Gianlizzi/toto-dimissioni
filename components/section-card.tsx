@@ -8,10 +8,10 @@ export function SectionCard({
   children: React.ReactNode;
 }) {
   return (
-    <section className="rounded-3xl border border-white/10 bg-white/5 p-5 shadow-2xl backdrop-blur">
-      <div className="mb-4">
-        <h2 className="text-lg font-semibold text-white">{title}</h2>
-        {subtitle ? <p className="mt-1 text-sm text-slate-400">{subtitle}</p> : null}
+    <section className="rounded-3xl border border-[#8B237D]/10 bg-white p-6 shadow-xl shadow-slate-200/50">
+      <div className="mb-5 border-b border-slate-100 pb-4">
+        <h2 className="text-xl font-black tracking-tight text-[#8B237D]">{title}</h2>
+        {subtitle && <p className="mt-1 text-sm font-medium text-slate-500">{subtitle}</p>}
       </div>
       {children}
     </section>
